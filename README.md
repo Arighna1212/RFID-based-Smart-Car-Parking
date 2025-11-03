@@ -1,6 +1,6 @@
 # 🚗 **IoT Smart Parking System Using RFID**
 
-![IoT Smart Parking Banner](https://img.icons8.com/external-flat-juicy-fish/64/000000/parking.png)
+![IoT Smart Parking Banner]
 
 A modern **IoT-based Smart Parking System** powered by **ESP32** and **RFID technology** to automate vehicle identification, manage parking efficiently, and enhance user convenience through real-time monitoring.
 
